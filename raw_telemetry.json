@@ -1,0 +1,13 @@
+[
+  {"sat_id": "SAT-1", "temp_c": "42.5", "status": "OK"},
+  {"sat_id": "SAT-2", "temp_c": null, "status": "OK"},
+  {"sat_id": "SAT-1", "temp_c": 88.1, "status": "WARN"},
+  {"sat_id": "SAT-3", "temp_c": "15.0", "status": "ERR"},
+  {"sat_id": "SAT-4", "status": "OK"},
+  {"sat_id": "SAT-1", "temp_c": "N/A", "status": "OK"},
+  {"sat_id": "SAT-2", "temp_c": "91.4", "status": "WARN"},
+  {"sat_id": "SAT-2", "temp_c": 65.0, "status": "OK"},
+  {"sat_id": "SAT-5", "temp_c": 52.3, "status": "OK"},
+  {"sat_id": "SAT-5", "temp_c": "61.1", "status": "OK"},
+  {"sat_id": "SAT-5", "temp_c": 55.0, "status": "OK"}
+]
